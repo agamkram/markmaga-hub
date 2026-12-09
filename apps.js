@@ -3,6 +3,15 @@
  */
 export const APPS = [
   {
+    id: "foundersarchive-app",
+    name: "Founders Archive",
+    href: "https://foundersarchive.markmaga.com",
+    img: "images/ss-foundersarchive.webp?v=1",
+    imgW: 1170,
+    imgH: 2532,
+    hint: "Founding texts · scans · flags · people · terms",
+  },
+  {
     id: "superearth-app",
     name: "SuperEarth",
     href: "https://superearth.markmaga.com",
@@ -91,15 +100,6 @@ export const APPS = [
     imgW: 900,
     imgH: 1838,
     hint: "Citizen map of the U.S. federal government · Icicle Tree Circles Sankey",
-  },
-  {
-    id: "foundersarchive-app",
-    name: "Founders Archive",
-    href: "https://foundersarchive.markmaga.com",
-    img: "images/ss-foundersarchive.webp?v=1",
-    imgW: 1170,
-    imgH: 2532,
-    hint: "Founding texts · scans · flags · people · terms",
   },
   {
     id: "supermars-app",
