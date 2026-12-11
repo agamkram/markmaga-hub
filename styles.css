@@ -670,9 +670,7 @@ body.mode-sphere .intro {
 }
 
 body.mode-sphere .intro h1 {
-  margin-bottom: 0.25rem;
-  font-size: clamp(1.05rem, 2.8vw, 1.4rem);
-  text-shadow: none;
+  display: none;
 }
 
 body.mode-sphere .intro p {
@@ -719,10 +717,6 @@ body.mode-sphere .intro-cta {
 }
 
 @media (max-width: 719px) {
-  body.mode-sphere .intro h1 {
-    font-size: 1rem;
-  }
-
   body.mode-sphere .intro p {
     font-size: 0.75rem;
   }
